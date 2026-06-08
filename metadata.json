@@ -1,0 +1,6 @@
+{
+  "name": "1000SUN Solar Solutions",
+  "description": "Premium landing and solar optimizer platform for 1000SUN Renewable & Green Energy Solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

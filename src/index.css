@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", var(--font-sans);
+  --font-mono: "Fira Code", ui-monospace, monospace;
+
+  /* Overriding default emerald to rich Vibrant Green */
+  --color-emerald-50: #f0fdf4;
+  --color-emerald-100: #dcfce7;
+  --color-emerald-200: #bbf7d0;
+  --color-emerald-300: #86efac;
+  --color-emerald-400: #4ade80;
+  --color-emerald-500: #16a34a;
+  --color-emerald-600: #15803d;
+  --color-emerald-700: #166534;
+  --color-emerald-800: #14532d;
+  --color-emerald-900: #0f2e1a;
+
+  /* Overriding default yellow/amber to high-contrast Vibrant Yellow/Golds */
+  --color-amber-50: #fef9c3;
+  --color-amber-100: #fef08a;
+  --color-amber-200: #fde047;
+  --color-amber-300: #FFDA63;
+  --color-amber-400: #facc15;
+  --color-amber-500: #eab308;
+  --color-amber-600: #ca8a04;
+  --color-amber-700: #854d0e;
+
+  /* Custom solar-themed luxury colors */
+  --color-solar-yellow: #FFDA63;
+  --color-solar-amber: #facc15;
+  --color-solar-green: #16a34a;
+  --color-solar-emerald: #15803d;
+  --color-solar-dark: #121c17;
+  --color-solar-light: #fbfdfa;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+body {
+  background-color: #fcfffb; /* Soft off-white with an organic hint of olive/green */
+  color: #1f2937;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+/* Custom fade entrance class for items */
+.fade-up-element {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Smooth glow effect */
+.solar-glow {
+  box-shadow: 0 0 50px -10px rgba(245, 158, 11, 0.15);
+}
+
+.emerald-glow {
+  box-shadow: 0 0 50px -10px rgba(16, 185, 129, 0.15);
+}
